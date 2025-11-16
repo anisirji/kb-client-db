@@ -1,0 +1,8 @@
+src
+example.ts
+tsconfig.json
+*.log
+.env
+.DS_Store
+coverage
+node_modules

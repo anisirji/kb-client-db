@@ -1,0 +1,44 @@
+{
+  "name": "@anisirji/kb-client",
+  "version": "1.0.0",
+  "description": "Universal vector database client for ChromaDB and Pinecone with OpenAI embeddings. Simple addData() and getData() API for semantic search, RAG applications, and knowledge base management.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "vector-database",
+    "chromadb",
+    "pinecone",
+    "openai",
+    "embeddings",
+    "semantic-search",
+    "rag",
+    "knowledge-base",
+    "ai",
+    "machine-learning",
+    "retrieval",
+    "similarity-search",
+    "vector-search",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anisirji/kb-client-db.git"
+  },
+  "dependencies": {
+    "@pinecone-database/pinecone": "^3.0.3",
+    "chromadb": "^1.8.1",
+    "openai": "^4.77.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
