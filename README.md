@@ -1,5 +1,9 @@
 # KB Client
 
+[![npm version](https://badge.fury.io/js/@anisirji%2Fkb-client.svg)](https://www.npmjs.com/package/@anisirji/kb-client)
+[![GitHub release](https://img.shields.io/github/v/release/anisirji/kb-client-db)](https://github.com/anisirji/kb-client-db/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 > Simple, clean Knowledge Base client for adding and retrieving data from vector database
 
 A lightweight wrapper around **ChromaDB** (local & cloud) and **Pinecone** (cloud) with OpenAI that makes it dead simple to:
@@ -12,10 +16,15 @@ A lightweight wrapper around **ChromaDB** (local & cloud) and **Pinecone** (clou
 ## Installation
 
 ```bash
-npm install @quickcontent/kb-client
+npm install @anisirji/kb-client
 # or
-bun add @quickcontent/kb-client
+bun add @anisirji/kb-client
 ```
+
+**Links:**
+- 📦 [npm Package](https://www.npmjs.com/package/@anisirji/kb-client)
+- 🐙 [GitHub Repository](https://github.com/anisirji/kb-client-db)
+- 🚀 [Latest Release](https://github.com/anisirji/kb-client-db/releases)
 
 ## Quick Start
 
